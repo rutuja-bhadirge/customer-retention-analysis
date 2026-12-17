@@ -1,0 +1,4 @@
+Tier,Customers,Came_Back_Pct
+Active (0-90 days),1986,76.1
+Dormant (91-180 days),653,54.5
+Churned (over 180 days),2330,30.5
