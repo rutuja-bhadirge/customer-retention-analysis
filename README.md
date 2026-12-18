@@ -14,11 +14,11 @@ A UK online gift retailer has thousands of customers but no clear view of who dr
 2. **A fixed 90-day churn rule is unreliable.** About 19% of gaps between a customer's purchases are longer than 90 days. In a backtest, 36% of customers flagged as churned at 90 days bought again within six months.
 3. **Three risk tiers describe customers better than one yes/no label:**
 
-   | Tier | Days since last purchase | Customers | Came back (backtest) |
+   | Tier | Days since last purchase | Customers (backtest, 10 Jun 2011) | Came back  by 9 Dec 2011 |
    |---|---|---|---|
-   | Active | 0–90 | 2,889 | 76.1% |
-   | Dormant | 91–180 | 591 | 54.5% |
-   | Churned | over 180 | 2,398 | 30.5% |
+   | Active | 0–90 | 1,986 | 76.1% |
+   | Dormant | 91–180 | 653 | 54.5% |
+   | Churned | over 180 | 2,330 | 30.5% |
 
 4. **591 dormant customers** (409 Loyal and 182 Needs Attention, £1.06M past spend) are the best win-back target. 821 At Risk customers (£1.59M past spend) are worth a small, measured offer.
 5. **Retention is seasonal.** Customers first seen in November and December 2010 (Christmas shoppers) retained worst, with about 5–13% buying again in months 2–6 against roughly 15–30% for most cohorts.
