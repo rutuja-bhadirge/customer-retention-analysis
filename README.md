@@ -20,6 +20,8 @@ A UK online gift retailer has thousands of customers but no clear view of who dr
    | Dormant | 91–180 | 653 | 54.5% |
    | Churned | over 180 | 2,330 | 30.5% |
 
+As at 10 Dec 2011, the live customer base is 2,889 Active, 591 Dormant and 2,398 Churned.
+
 4. **591 dormant customers** (409 Loyal and 182 Needs Attention, £1.06M past spend) are the best win-back target. 821 At Risk customers (£1.59M past spend) are worth a small, measured offer.
 5. **Retention is seasonal.** Customers first seen in November and December 2010 (Christmas shoppers) retained worst, with about 5–13% buying again in months 2–6 against roughly 15–30% for most cohorts.
 
