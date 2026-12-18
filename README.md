@@ -207,4 +207,5 @@ The base workflow (SQL cleaning, RFM scoring and a Power BI dashboard) follows t
 ## Author
 
 **Rutuja Bhadirge**
+
 [LinkedIn](https://www.linkedin.com/in/rutuja-bhadirge/) · [GitHub](https://github.com/rutuja-bhadirge) · bhadirgerutuja@gmail.com
